@@ -1,5 +1,5 @@
 # Concept
-* Ideas & Concept
-* Job Stories
-* Requirements
-* Interface Wireframe
+* [Ideas & Concept](https://github.com/Txai-HvA/BlokTech/wiki/Ideas-&-Concept)
+* [Job Stories](https://github.com/Txai-HvA/BlokTech/wiki/Job-Stories)
+* [Requirements](https://github.com/Txai-HvA/BlokTech/wiki/Requirements)
+* [Interface](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
