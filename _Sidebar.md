@@ -5,4 +5,4 @@
 * [Interface](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
 
 # Front-end
-* [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings
+* [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
