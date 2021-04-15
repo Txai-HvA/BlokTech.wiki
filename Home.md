@@ -1,1 +1,1 @@
-Welcome to the BlokTech wiki!
+BlokTech wiki!
