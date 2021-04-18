@@ -6,5 +6,7 @@ Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat
 * De gebruiker moet genres aan zijn profiel kunnen toevoegen.
 * De gebruiker moet artiesten aan zijn profiel kunnen toevoegen.
 * De gebruiker moet kunnen filteren op genres.
+* De gebruiker moet tijdens het invullen van genres suggesties krijgen..
 * De gebruiker moet kunnen filteren op artiesten.
+* De gebruiker moet tijdens het invullen van artiesten suggesties krijgen.
 * De gebruiker moet tijdens het filteren informatie zien van de gebruikers.
