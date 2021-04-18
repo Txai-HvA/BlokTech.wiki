@@ -3,6 +3,7 @@
 * [Job Stories](https://github.com/Txai-HvA/BlokTech/wiki/Job-Stories)
 * [Requirements](https://github.com/Txai-HvA/BlokTech/wiki/Requirements)
 * [Interface](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
+* [Design & Styling](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
 
 # Front-end
 * [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
