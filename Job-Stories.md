@@ -4,5 +4,6 @@
 4. Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
 5. Wanneer ik een gebruiker vind met dezelfde muzieksmaak, wil ik graag kunnen communiceren met die persoon, zodat we kunnen praten over muziek.
 
-**De Job Story waar ik op ga focussen is: **
-4. Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
+**De Job Story waar ik op ga focussen is:** 
+
+Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
