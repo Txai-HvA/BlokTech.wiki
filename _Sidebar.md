@@ -1,5 +1,5 @@
 # Concept
-* [Ideas & Concept](https://github.com/Txai-HvA/BlokTech/wiki/Ideas-&-Concept)
+* [Concept](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
 * [Job Stories](https://github.com/Txai-HvA/BlokTech/wiki/Job-Stories)
 * [Requirements](https://github.com/Txai-HvA/BlokTech/wiki/Requirements)
 * [Interface](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
