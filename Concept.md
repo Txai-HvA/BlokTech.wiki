@@ -1,1 +1,1 @@
-.
+Het concept is een matching applicatie waar je gekoppeld word aan **mensen met dezelfde muzieksmaak**. De doelgroep zijn mensen die echt houden van muziek en studenten. In de app zou de gebruiker andere gebruikers kunnen vinden op basis van genres en artiesten. Als je gekoppeld wordt aan een gebruiker kan je vervolgens met hem/haar een gesprek starten. 
