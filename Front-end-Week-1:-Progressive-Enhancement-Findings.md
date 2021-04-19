@@ -13,7 +13,9 @@ Tenslotte hebben we de toppings en accessoires. Kaarsen kunnen de functie van ee
 
 ## Voordelen van Progressive Enhancement
 
-Volgens het Progressive Enhancement principe horen informatie en basisfunctionaliteiten van websites te werken in alle browsers en mobiele apparaten, zonder dat stylesheets of JavaScripts daarbij nodig zijn. Voor verbetering van de layout en werking mag er wel gebruik gemaakt worden van stylesheets en JavaScripts. Daarnaast wordt de hoeveelheid broncode beperkt gehouden. Het gebruik van de Progressive Enhancement zorgt er ook voor dat je website meer toegankelijker en de gebruiksvriendelijker wordt (Online Marketing Agency, 2020). Dit komt doordat websites semantisch zijn opgesteld, waardoor screen readers beter door die websites heen gaan (Tse, 2017). 
+Volgens het Progressive Enhancement principe horen informatie en basisfunctionaliteiten van websites te werken in alle browsers en mobiele apparaten, zonder dat stylesheets of JavaScripts daarbij nodig zijn. Voor verbetering van de layout en werking mag er wel gebruik gemaakt worden van stylesheets en JavaScripts. 
+
+Daarnaast wordt de hoeveelheid broncode beperkt gehouden. Het gebruik van de Progressive Enhancement zorgt er ook voor dat je website toegankelijker en de gebruiksvriendelijker wordt (Online Marketing Agency, 2020). Dit komt doordat websites semantisch zijn opgesteld, waardoor screen readers beter door die websites heen gaan (Tse, 2017). 
 
 Verder kunnen zoekmachines deze websites beter vinden, omdat de basisversie gebaseerd is op HTML en deze dus beter zijn geoptimaliseerd voor zoekmachines (Online Marketing Agency, 2020).
 
