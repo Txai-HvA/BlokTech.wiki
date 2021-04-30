@@ -1,6 +1,6 @@
 ## HTML
 ![HTML](https://i.imgur.com/jJG72Fs.png)
-![HTML](https://i.imgur.com/jJG72Fs.png)
+![HTML](https://imgur.com/10bXh3q)
 
 ## HTML & CSS
 ![CSS](https://i.imgur.com/gUu8F11.png)
