@@ -8,7 +8,7 @@
 
 - De profiel foto's en filterknop worden rond
 - De genre- en artiesten list items komen in afgeronde rechthoeken
-- Textboxes en de meeste knoppen krijgen afgeronde rechthoeken
+- Textboxes en de meeste knoppen worden afgeronde rechthoeken
 - De navigatie links komen onderaan te staan in rechthoeken
 - Bij "Edit profile" kan je genres wegklikken.
 
