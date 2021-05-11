@@ -8,3 +8,5 @@
 
 # Front-end
 * [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Scope](https://github.com/Txai-HvA/BlokTech/wiki/Scope)
+* [Context](https://github.com/Txai-HvA/BlokTech/wiki/Context)
