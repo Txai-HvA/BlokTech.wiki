@@ -5,13 +5,13 @@ Ik heb de volgende job stories bedacht.
 3. Wanneer ik tijdens het matchen een gebruiker tegen kom die mijn muzieksmaak deelt, wil ik zijn/haar profiel bewaren, zodat ik later met hem/haar in contact kan komen.
 4. Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
 5. Wanneer ik een gebruiker vind met dezelfde muzieksmaak, wil ik graag kunnen communiceren met die persoon, zodat we kunnen praten over muziek.
-6. Wanneer ik eem account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
+6. Wanneer ik een account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
 
 ## Gekozen Job Stories
 
 Uiteindelijk heb ik gekozen voor deze twee job stories.
 
 - Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
-- Wanneer ik eem account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
+- Wanneer ik een account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
 
 Filteren is belangrijk in mijn app, omdat je zo specifiek mogelijk wil zoeken naar mensen die luisteren naar dezelfde genres en artiesten. Profiel bewerken had ik gekozen, omdat ik een post/put methode nodig had.
