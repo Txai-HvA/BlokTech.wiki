@@ -5,6 +5,14 @@
 * [Interface](https://github.com/Txai-HvA/BlokTech/wiki/Interface)
 * [Design & Styling](https://github.com/Txai-HvA/BlokTech/wiki/Design-&-Styling)
 
+# Configuration
+* [Version Control](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Text Editor](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Command Line](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Coding standards](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Linters](https://github.com/Txai-HvA/BlokTech/wiki/Linters)
+* [Deployment](https://github.com/Txai-HvA/BlokTech/wiki/Deployment)
+
 # Front-end
 * [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 * [Codeplan](https://github.com/Txai-HvA/BlokTech/wiki/Codeplan)
