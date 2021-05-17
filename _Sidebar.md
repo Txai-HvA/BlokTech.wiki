@@ -9,7 +9,7 @@
 * [Version Control](https://github.com/Txai-HvA/BlokTech/wiki/Version-Control)
 * [Text Editor](https://github.com/Txai-HvA/BlokTech/wiki/Text-Editor)
 * [Command Line](https://github.com/Txai-HvA/BlokTech/wiki/Command-Line)
-* [Coding standards](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Coding standards](https://github.com/Txai-HvA/BlokTech/wiki/Coding-standards)
 * [Linters](https://github.com/Txai-HvA/BlokTech/wiki/Linters)
 * [Deployment](https://github.com/Txai-HvA/BlokTech/wiki/Deployment)
 
