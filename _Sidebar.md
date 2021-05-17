@@ -18,3 +18,5 @@
 * [Codeplan](https://github.com/Txai-HvA/BlokTech/wiki/Codeplan)
 * [Scope](https://github.com/Txai-HvA/BlokTech/wiki/Scope)
 * [Context](https://github.com/Txai-HvA/BlokTech/wiki/Context)
+* [Closure](https://github.com/Txai-HvA/BlokTech/wiki/Closure)
+* [Hoisting](https://github.com/Txai-HvA/BlokTech/wiki/Hoisting)
