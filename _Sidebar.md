@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/Txai-HvA/BlokTech/wiki/Design-&-Styling)
 
 # Configuration
-* [Version Control](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
+* [Version Control](https://github.com/Txai-HvA/BlokTech/wiki/Version-Control)
 * [Text Editor](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
 * [Command Line](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
 * [Coding standards](https://github.com/Txai-HvA/BlokTech/wiki/Concept)
