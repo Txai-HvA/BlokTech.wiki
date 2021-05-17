@@ -17,11 +17,7 @@ Aangezien ik deze user id vaker gebruik en voor sommige onduidelijk is wat het i
 
 Dode code is net zo slecht als dubbele code. Er is geen reden om het in je codebase te houden. Als je het later weer wilt gebruiken, kan je ook terug gaan in je versie geschiedenis of het ergens anders opschrijven.
 
-Dit stukje code werd niet meer gebruikt, omdat de .env file op een andere manier wordt opgeroepen
-
-![Voor](https://i.gyazo.com/c607d36ab1edee676bad267027d47f95.png)
-
-![Na](https://i.gyazo.com/b71cd726cbb90a73cb0b0dcb1d3989d1.png)
+///
 
 ## Only comment things that have business logic complexity
 
