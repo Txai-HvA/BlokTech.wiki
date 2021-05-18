@@ -19,14 +19,14 @@
 
 # Client-side
 
-* [JavaScript concepts]()
-* [Component]()
+* [JavaScript concepts](https://github.com/Txai-HvA/BlokTech/wiki/JavaScript-concepts)
+* [Component](https://github.com/Txai-HvA/BlokTech/wiki/Component)
 
 # Meta
 
-* [Feedback]()
-* [Progress]()
-* [Resources]()
+* [Feedback](https://github.com/Txai-HvA/BlokTech/wiki/Feedback)
+* [Progress](https://github.com/Txai-HvA/BlokTech/wiki/Progress)
+* [Resources](https://github.com/Txai-HvA/BlokTech/wiki/Resources)
 
 # Front-end
 * [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
