@@ -15,9 +15,13 @@ Aangezien ik deze user id vaker gebruik en voor sommige onduidelijk is wat het i
 
 ## Remove dead code
 
-Dode code is net zo slecht als dubbele code. Er is geen reden om het in je codebase te houden. Als je het later weer wilt gebruiken, kan je ook terug gaan in je versie geschiedenis of het ergens anders opschrijven.
+Dode code is net zo slecht als dubbele code. Er is geen reden om het in je codebase te houden. Als je het later weer wilt gebruiken, kan je ook terug gaan in je versie geschiedenis of het ergens anders opschrijven. Aangezien ik **const result** niet opnieuw gebruikte, had ik deze verwijderd.
 
-///
+![Voor](https://i.gyazo.com/fd2f67107dadc41158a88c22a95edd74.png)
+
+**Na**
+
+![Na](https://i.gyazo.com/e03c7878995131a60f203a6739c973d4.png)
 
 ## Only comment things that have business logic complexity
 
@@ -27,6 +31,10 @@ Comments zijn geen vereiste. Goede code documenteert zichzelf meestal. Ik heb co
 
 ![Voor](https://i.gyazo.com/31e83ae0bd6184d940035cb4d95ab23a.png)
 
+![Voor](https://i.gyazo.com/b293ca4a4629fa348be2590b7ca6ec4e.png)
+
 **Na**
 
 ![Na](https://i.gyazo.com/20eaeaef0e8298f420f2aab87937ae4d.png)
+
+![Na](https://i.gyazo.com/4fbfee4569f1465e9471a2afe9971d0f.png)
