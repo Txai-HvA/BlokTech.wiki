@@ -17,6 +17,17 @@
 * [Templating engine](https://github.com/Txai-HvA/BlokTech/wiki/Templating-engine)
 * [Database structure](https://github.com/Txai-HvA/BlokTech/wiki/Database-structure)
 
+# Client-side
+
+* [JavaScript concepts]()
+* [Component]()
+
+# Meta
+
+* [Feedback]()
+* [Progress]()
+* [Resources]()
+
 # Front-end
 * [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 * [Codeplan](https://github.com/Txai-HvA/BlokTech/wiki/Codeplan)
