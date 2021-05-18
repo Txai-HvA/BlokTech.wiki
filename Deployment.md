@@ -1,4 +1,1 @@
-- Dev Ed. (2019, 13 maart). Learn Sass In 20 Minutes | Sass Crash Course. YouTube. https://www.youtube.com/watch?v=Zz6eOVaaelI
-- HTML Form text input suggestions box. (2011, 23 juni). Stack Overflow. https://stackoverflow.com/questions/6459832/html-form-text-input-suggestions-box
-- Junior Developer Central. (2020, 29 september). How To Upload Files With Node.js. YouTube. https://www.youtube.com/watch?v=ysS4sL6lLDU
-- Overflow:hidden dots at the end. (2009, 28 januari). Stack Overflow. https://stackoverflow.com/questions/486563/overflowhidden-dots-at-the-end
+.
