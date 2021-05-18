@@ -50,3 +50,17 @@ Ik wilde bepaalde stukken code van elkaar scheiden, maar dit zorgde eigenlijk al
 **Na**
 
 ![Na](https://i.gyazo.com/d7a6e83a9b9eb28e2ce5ab7004e45041.png)
+
+## Don't leave commented out code in your codebase
+
+Code die gecomment is die je niet meer gaat gebruiken, kan je net zo goed weg halen. Het blijft altijd bewaard in je versie geschiedenis.
+Aangezien ik nu een database gebruik, is het niet meer nodig deze gecommente code te behouden.
+
+**Voor**
+
+![Voor](https://i.gyazo.com/6d639e0d89758fc92d08e70bb016ee73.png)
+
+**Na**
+
+![Na](https://i.gyazo.com/f6f7ba5a2e84c4e7a592b883ca7f1fa5.png)
+
