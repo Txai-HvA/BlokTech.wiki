@@ -6,6 +6,7 @@ Ik gebruik sinds voor de opleiding al Visual Studio Code. Ik heb eerder gewerkt 
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), voor het spotten van errors, bugs, dode code, dubbele code, etc.
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), een formatter voor het netjes maken van mijn code. Werkt goed in combinatie met ESLint.
 - [Nunjucks](https://marketplace.visualstudio.com/items?itemName=ronnidc.nunjucks), voor het definiëren van de syntax van Nunjucks.
+- [Live Sass Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass), voor het omzetten van sass bestanden naar css.
 
 ### Theme & Font
 
