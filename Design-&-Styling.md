@@ -5,7 +5,7 @@ De hoofdkleur is wit of grijs. Knoppen en links hebben verschillende kleuren. Af
 
 ## Kleurenpalet
 
-![Kleurenpalet](https://i.imgur.com/xWc3yZc.png)
+![Kleurenpalet](https://i.imgur.com/8T7ChcY.png)
 
 ## Bronnen
 - Instagram - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.instagram.android&hl=nl&gl=US
