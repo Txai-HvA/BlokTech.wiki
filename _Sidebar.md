@@ -19,7 +19,6 @@
 
 # Client-side
 
-* [JavaScript concepts](https://github.com/Txai-HvA/BlokTech/wiki/JavaScript-concepts)
 * [Component](https://github.com/Txai-HvA/BlokTech/wiki/Component)
 
 # Meta
