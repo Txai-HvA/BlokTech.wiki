@@ -38,3 +38,15 @@ Comments zijn geen vereiste. Goede code documenteert zichzelf meestal. Ik heb co
 ![Na](https://i.gyazo.com/20eaeaef0e8298f420f2aab87937ae4d.png)
 
 ![Na](https://i.gyazo.com/4fbfee4569f1465e9471a2afe9971d0f.png)
+
+## Avoid positional markers
+
+Ik wilde bepaalde stukken code van elkaar scheiden, maar dit zorgde eigenlijk alleen maar voor dat het er rommelig uit zag.
+
+**Voor**
+
+![Voor](https://i.gyazo.com/9cf3a1b955b696b455bdfb6af597c30e.png)
+
+**Na**
+
+![Na](https://i.gyazo.com/d7a6e83a9b9eb28e2ce5ab7004e45041.png)
