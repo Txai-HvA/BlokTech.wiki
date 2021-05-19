@@ -61,6 +61,10 @@ run();
 
 De scope in een andere scope is de **inner scope**. In het voorbeeld hierboven is de if code block scope is een inner scope van de run() functie scope. De scope dat om de andere scope heen zit is de **outer scope**. In het voorbeeld hierboven is de run() function scope is een **outer scope** van if code block scope (Pavlutin, 2020).
 
+### Nesting in mijn app
+
+![Nesting in mijn app](https://i.gyazo.com/7b1ee18e4057ae09fc49fa58536d8003.png)
+
 ## Bronnen
 - JavaScript Scope. (z.d.). W3schools. Geraadpleegd op 7 mei 2021, van https://www.w3schools.com/js/js_scope.asp
 - Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/
