@@ -28,8 +28,7 @@
 * [Resources](https://github.com/Txai-HvA/BlokTech/wiki/Resources)
 
 # Front-end
-* [Week 1: Progressive Enhancement Findings](https://github.com/Txai-HvA/BlokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
-* [Codeplan](https://github.com/Txai-HvA/BlokTech/wiki/Codeplan)
+* [Progressive Enhancement](https://github.com/Txai-HvA/BlokTech/wiki/Progressive-Enhancement
 * [Scope](https://github.com/Txai-HvA/BlokTech/wiki/Scope)
 * [Context](https://github.com/Txai-HvA/BlokTech/wiki/Context)
 * [Closure](https://github.com/Txai-HvA/BlokTech/wiki/Closure)
