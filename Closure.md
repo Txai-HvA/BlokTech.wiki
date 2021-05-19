@@ -28,11 +28,14 @@ function makeFunc() {
 var myFunc = makeFunc();
 myFunc();
 ```
-Deze code heeft exact hetzelfde effect als de code daar boven. Wat het verschil is is dat de displayName() inner function wordt teruggeven door de outer function voor dat het wordt uitgevoerd (MDN, 2021).
+Deze code heeft exact hetzelfde effect als de code daar boven. Het verschil is is dat de displayName() inner function wordt teruggeven door de outer function voor dat het wordt uitgevoerd (MDN, 2021).
 
 De reden dat dit nog steeds werkt is dat functies in JavaScript **closures** vormen. Een closure is een combinatie van een function en de lexical environment waarin die functie werd gedeclareerd. Deze environment bestaat uit alle local variabelen die binnen het bereik vielen op het moment dat de closure werd gemaakt (MDN, 2021).
 
 In dit geval is myFunc een verwijzing naar de instance van de functie displayName die is gecreëerd wanneer makeFunc word uitgevoerd. De instance van displayName behoud een verwijzing naar zijn lexical environment, waarbinnen de variabel name bestaat. Om deze reden blijft, wanneer myFunc wordt aangeroepen, de variabel name beschikbaar voor gebruik, en wordt "Mozilla" doorgegeven voor de alert (MDN, 2021). 
+
+
+
 
 ## Bronnen
 - Closures - JavaScript | MDN. (2021, 27 april). MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
