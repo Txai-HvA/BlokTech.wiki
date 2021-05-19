@@ -4,21 +4,22 @@
 
 ```javascript
 function init() {
-  var name = 'Mozilla'; // name is a local variable created by init
-  function displayName() { // displayName() is the inner function, a closure
-    alert(name); // use variable declared in the parent function
+  var name = 'Txai'; // name is een local variabel gecreëerd door init
+  function displayName() { // displayName() is een inner function, een closure
+    alert(name); // Gebruik variabel gedeclareerd in de parent function
   }
   displayName();
 }
 init();
 ```
+
 Dit is een voorbeeld van lexical scoping, die beschrijft hoe een parser variabel namen oplost wanneer functies genest zijn. init() creëert een local variable genaamd name en een functie genaamd displayName(). De displayName() functie is een inner function die is gedefineerd in init() en is alleen beschikbaar in de body van de init() functie. De displayName() function heeft geen eigen local variables, maar displayName() heeft toegang tot de variabel name gedeclareeerd in de parent function, init(). Als je de code runt, valt op dat de alert() statement in de displayName() function de value van name weergeeft, die gedeclareerd is in zijn parent function. Lexical verwijst naar het feit dat lexical scoping gebruik maakt van de locatie van de variabel die is gedeclareerd in de source code om te bepalen waar de variabel beschikbaar is. Nested functions hebben toegang tot variabelen gedeclareerd in hun outer scope (MDN, 2021).
 
 ## Closure
 
 ```javascript
 function makeFunc() {
-  var name = 'Mozilla';
+  var name = 'Txai';
   function displayName() {
     alert(name);
   }
