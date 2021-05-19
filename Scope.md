@@ -42,7 +42,7 @@ function myFunction() {
 
 ## Nesting
 
-Scopes kunnen genest worden. De functie run () maakt een scope aan en binnen de if condition codeblok creert het een andere scope.
+Scopes kunnen genest worden. De functie run () maakt een scope aan en binnen de if condition codeblok creëert het een andere scope. 
 
 ```javascript
 function run() {
