@@ -1,4 +1,4 @@
-Het standaard gedrag van JavaScript om declaraties naar boven te verplaatsen wordt **hoisting** genoemd. In JavaScript kan een variabele kan worden gebruikt voordat deze is gedeclareerd (W3Schools, 2021).
+Het standaard gedrag van JavaScript om declaraties naar boven te verplaatsen wordt **hoisting** genoemd. In JavaScript kan een variabele worden gebruikt voordat deze is gedeclareerd (W3Schools, 2021).
 
 ```javascript
 x = 10; //Geef x de waarde van 10
@@ -16,6 +16,8 @@ x = 10; //Geef x de waarde van 10
 elem = document.getElementById("demo"); 
 elem.innerHTML = x;
 ```
+
+Deze 2 stukken code geven exact hetzelfde resultaat.
 
 ## let & const
 
