@@ -31,4 +31,4 @@ new foo() // foo
 
 ## Bronnen 
 
-Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). Understanding Scope and Context in JavaScript. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+- Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). Understanding Scope and Context in JavaScript. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
