@@ -7,6 +7,10 @@ De hoofdkleur is wit of grijs. Knoppen en links hebben verschillende kleuren. Af
 
 ![Kleurenpalet](https://i.imgur.com/8T7ChcY.png)
 
+## Screenshots
+
+![Screenshots](https://i.imgur.com/mNCL8VV.png)
+
 ## Bronnen
 - Instagram - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.instagram.android&hl=nl&gl=US
 - Spotify - Muziek en podcasts - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.spotify.music&hl=nl&gl=US
