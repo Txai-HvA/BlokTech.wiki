@@ -19,6 +19,22 @@ Daarnaast wordt de hoeveelheid broncode beperkt gehouden. Het gebruik van de Pro
 
 Verder kunnen zoekmachines deze websites beter vinden, omdat de basisversie gebaseerd is op HTML en deze dus beter zijn geoptimaliseerd voor zoekmachines (Online Marketing Agency, 2020).
 
+## Progressive Enhancement in mijn app
+
+### HTML
+
+![HTML Screenshots](https://i.imgur.com/oMeMtwT.png)
+
+### CSS
+
+![CSS Screenshots](https://i.imgur.com/mNCL8VV.png)
+
+### JS
+
+![JS Screenshots](https://i.imgur.com/M3Wd2JD.gif)
+
+
+
 ## Bronnen:
 * Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
