@@ -29,6 +29,52 @@ foo() // window
 new foo() // foo
 ```
 
+## Global context
+
+In de global execution context (buiten een function), verwijst dit naar het global object (MDN, 2021).
+
+```javascript
+// In web browsers is het window object ook het global object:
+console.log(this === window); // true
+
+birthYear = 1995;
+console.log(window.birthYear); // 1995
+
+this.name = "Txai";
+console.log(window.name)  // "Txai"
+console.log(name)         // "Txai"
+```
+
+## Function context
+
+Binnen een functie hangt de waarde hiervan af van hoe de functie wordt aangeroepen. Doordat de onderstaande code zich niet in de strict mode bevindt en doordat de waarde hiervan niet wordt ingesteld door de aanroep, wordt dit standaard ingesteld op het global object, dat een venster in de browser is (MDN, 2021).
+
+```javascript
+function f1() {
+  return this;
+}
+
+// In de browser:
+f1() === window; // true
+
+// In Node:
+f1() === globalThis; // true
+```
+
+Als in de strict mode de waarde hiervan niet is ingesteld bij het invoeren van een  execution context, blijft deze echter ongedefinieerd, zoals in het volgende voorbeeld (MDN, 2021):
+
+```javascript
+function f2() {
+  'use strict'; // Zie strict mode
+  return this;
+}
+
+f2() === undefined; // true
+```
+
+
+
 ## Bronnen 
 
 - Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). Understanding Scope and Context in JavaScript. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+- this - JavaScript | MDN. (2021, 5 mei). MDN Webdocs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
