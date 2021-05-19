@@ -28,7 +28,7 @@
 * [Resources](https://github.com/Txai-HvA/BlokTech/wiki/Resources)
 
 # Front-end
-* [Progressive Enhancement](https://github.com/Txai-HvA/BlokTech/wiki/Progressive-Enhancement
+* [Progressive Enhancement](https://github.com/Txai-HvA/BlokTech/wiki/Progressive-Enhancement)
 * [Scope](https://github.com/Txai-HvA/BlokTech/wiki/Scope)
 * [Context](https://github.com/Txai-HvA/BlokTech/wiki/Context)
 * [Closure](https://github.com/Txai-HvA/BlokTech/wiki/Closure)
