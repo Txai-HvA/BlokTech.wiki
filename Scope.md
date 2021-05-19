@@ -19,6 +19,10 @@ console.log(message); // ReferenceError: message is not defined
 ```
 Wanneer je de message variabel probeert te loggen, geeft JavaScript een ReferenceError: message is not defined. Dit komt doordat de if code block een scope creeert voor de message variabel en deze is alleen toegankelijk binnen de scope (Pavlutin, 2020).
 
+### Local Scope in mijn app
+
+![Local Variabel](https://i.gyazo.com/22dabf218e9e3d291bd4a4ede54de84a.png)
+
 ## Global Scope
 
 Een **global** variabele is een variabele die buiten een functie wordt gedeclareerd en heeft een globaal bereik: alle scripts en functies op de webpagina hebben er toegang toe (W3schools, 2021). 
@@ -29,6 +33,12 @@ function myFunction() {
  
 }
 ```
+
+### Global Scope in mijn app
+
+![Global Variabel](https://i.gyazo.com/beb0d445e99cf62f0249b56621f53cd8.png)
+
+![Global Variabel in functie](https://i.gyazo.com/883a0284c34dbdba8d5fa8f7f7c4a12c.png)
 
 ## Nesting
 
