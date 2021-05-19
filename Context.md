@@ -2,7 +2,7 @@
 
 Context en scope zijn niet hetzelfde. 
 
-Elke functie aanroep heeft een scope een een context die eraan is gekoppeld. Scope is function-based en context is object-based. Scope heeft betrekking op de variable toegang van een functie wanneer deze wordt aangeroepen en is uniek voor elke aanroep. Context is altijd de waarde van het trefwoord **this**, wat een verwijzing is naar het object dat de momenteel uitgevoerde code "bezit" (Ryan Morr., 2013). 
+Elke functie aanroep heeft een scope een een context die eraan is gekoppeld. Scope is **function-based** en context is **object-based**. Scope heeft betrekking op de variable toegang van een functie wanneer deze wordt aangeroepen en is uniek voor elke aanroep. Context is altijd de waarde van het trefwoord **this**, wat een verwijzing is naar het object dat de momenteel uitgevoerde code "bezit" (Ryan Morr., 2013). 
 
 
 ## this
