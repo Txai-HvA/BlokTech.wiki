@@ -35,5 +35,19 @@ genre = "Pop";
 const genre;
 ```
 
+### let & const in mijn app
+
+Deze code werkt wel.
+
+![Code die werkt](https://i.gyazo.com/45f03264181fb502afba061832ace516.png)
+
+Deze code werkt niet.
+
+![Code die niet werkt](https://i.gyazo.com/9faaa304c863745f63e8f047d36154e0.png)
+
+![ReferenceError](https://i.gyazo.com/a80059cc81856a98385e65f6ffabdf23.png)
+
+
+
 ## Bronnen
 - JavaScript Hoisting. (z.d.). W3Schools. Geraadpleegd op 15 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
