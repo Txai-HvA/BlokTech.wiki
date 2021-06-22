@@ -11,11 +11,11 @@ Ik heb de volgende job stories bedacht.
 
 Uiteindelijk heb ik gekozen voor deze twee job stories.
 
-- 4. Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
+- 4 Wanneer ik zoek naar gebruikers, wil ik kunnen zoeken op genre of artiest, zodat ik sneller mensen vind met dezelfde muzieksmaak als ik.
 
 Filteren is belangrijk in mijn app, omdat je zo specifiek mogelijk wil zoeken naar mensen die luisteren naar dezelfde genres en artiesten. 
 Ik heb gekozen voor deze job story, omdat ik iets anders wilde doen dan liken en ik dacht dat een filter functie maken wat uitdagender zou zijn. 
 
-- 6. Wanneer ik een account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
+- 6 Wanneer ik een account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
 
 Profiel bewerken had ik gekozen, omdat ik een post/put methode nodig had.
