@@ -11,9 +11,6 @@ De kleuren van mijn terminal waren die van het thema die ik gebruikte, [Aurora X
 ![Terminal config](https://i.gyazo.com/75f11e9f29866cfafa202fa12ec0adbe.png)
 ![Terminal](https://i.gyazo.com/fe9a00b8a3f68653c52761739ed9b16e.png)
 
-## Bronnen
-- Microsoft. (2016, 14 april). Theme Color. https://code.visualstudio.com/api/references/theme-color
-
 ## Aliases
 
 Ik heb met Git Bash aliases gebruikt. Aliases zijn custom shortcuts voor commandos en zorgen ervoor dat ik sneller nieuwe commits kan pushen.
