@@ -64,3 +64,12 @@ Aangezien ik nu een database gebruik, is het niet meer nodig deze gecommente cod
 
 ![Na](https://i.gyazo.com/f6f7ba5a2e84c4e7a592b883ca7f1fa5.png)
 
+## Overig
+
+Tenslotte heb ik met eslint ingesteld dat:
+- Semicoloms verwijderd worden
+- Er wordt altijd met 4 spaties ingesprongen
+- Alleen enkel quotes mogen worden gebruikt
+- Variabelen die niet worden gebruikt geven een error
+
+![Eslint config](https://i.gyazo.com/132020f439f673142779ba2557ecb4e9.png)
