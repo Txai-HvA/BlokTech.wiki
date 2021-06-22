@@ -4,6 +4,7 @@ Ik gebruik sinds voor de opleiding al Visual Studio Code. Ik heb eerder gewerkt 
 ## Settings
 
 - Cursor style heb ik aangepast van line naar block. Dit heb ik gedaan, zodat ik sneller spot waar ik typ, omdat block het meest opvalt.
+
 ![Cursor style](https://i.gyazo.com/8bff5f005ed3642a45bdbffe9c6b8b22.png)
 ![Block](https://i.gyazo.com/b19bdca3788b693e4870ba58dc6b000d.png)
 - Format on Paste staat aan, zodat als ik code gebruik van iemand anders dat die code meteen goed geformat is. (Ik vermeld natuurlijk netjes de bron) 
