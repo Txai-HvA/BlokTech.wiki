@@ -3,7 +3,3 @@ Voor het opslaan van data gebruik ik MongoDB. MongoDB is een document database e
 ## Structure
 
 ![Database structuur](https://i.imgur.com/nqlxmRT.png)
-
-## Bronnen
-
-- MongoDB. (z.d.). What is NoSQL? NoSQL Databases Explained. Geraadpleegd op 15 mei 2021, van https://www.mongodb.com/nosql-explained
