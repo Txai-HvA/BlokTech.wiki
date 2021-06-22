@@ -1,18 +1,18 @@
 Voor de filter feature heb ik een toggle functie gemaakt in Javascript, die het filter menu toont/verbergt. In deze animatie komt het filter menu van rechts naar links het beeld in.
 
 ```javascript
-let filterButton = document.querySelector("#filterButton");
-let filterMenu = document.querySelector("#filterMenu");
-let filterDoneButton = document.querySelector("#filterDoneButton");
+let filterButton = document.querySelector('#filterButton')
+let filterMenu = document.querySelector('#filterMenu')
 
-//Shows/Hides Filter menu
-function toggleFilterMenu() {
-    filterMenu.classList.toggle("showFilterMenu");
-    filterMenu.scrollIntoView({ behavior: "smooth" });
-}
-
-filterButton.addEventListener("click", toggleFilterMenu);
-filterDoneButton.addEventListener("click", toggleFilterMenu);
+// // Shows/Hides Filter menu
+filterButton.addEventListener('click', () => {
+    if (filterMenu.classList.contains('showFilterMenu')) {
+        filterMenu.classList.remove('showFilterMenu')
+    } else {
+        filterMenu.classList.add('showFilterMenu')
+    }
+    filterMenu.scrollIntoView({ behavior: 'smooth' })
+})
 ```
 
 Hoe het eruit ziet:
