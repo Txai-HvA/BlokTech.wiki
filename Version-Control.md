@@ -26,5 +26,3 @@ $ git push
 ```
 
 
-## Bronnen
-- Git - About Version Control. (z.d.). Git - About Version Control. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
