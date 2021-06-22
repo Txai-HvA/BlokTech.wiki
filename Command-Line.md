@@ -4,4 +4,11 @@ De CLI die ik gebruiken zijn bash en de ingebouwde terminal van Visual Studio Co
 
 VHhhaS1IdkEK
 
+## VSCode Terminal
+
+De kleuren van mijn terminal waren die van het thema die ik gebruikte, [Aurora X](https://marketplace.visualstudio.com/items?itemName=marqu3s.aurora-x). Ik heb dit veranderd naar Discord kleuren, zodat het als een los component voelt.
+
+![Terminal config](https://i.gyazo.com/75f11e9f29866cfafa202fa12ec0adbe.png)
+![Terminal](https://i.gyazo.com/fe9a00b8a3f68653c52761739ed9b16e.png)
+
 
