@@ -17,3 +17,4 @@
 - Tate, D. (2018, 13 maart). JavaScript Templating: What is Templating? - Darlene Tate. Medium. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
 - MongoDB. (z.d.). What is NoSQL? NoSQL Databases Explained. Geraadpleegd op 15 mei 2021, van https://www.mongodb.com/nosql-explained
 - alias for Git Bash on Windows. wzup (z.d.). Gist. Geraadpleegd op 20 juni 2021, van https://gist.github.com/wzup/36b5159d8c580b827384
+- Microsoft. (2016, 14 april). Theme Color. https://code.visualstudio.com/api/references/theme-color
