@@ -41,7 +41,3 @@ Ik heb gekozen voor ESLint, omdat deze het populairste is, waardoor er genoeg do
 ## Prettier 
 
 Prettier is de formatter die ik gebruik. Formatters zijn bedoelt om je code goed te structureren, door bijvoorbeeld regels te laten inspringen of komma's/punt komma's toe te voegen. Prettier kan je gebruiken als je werkt in bijvoorbeeld HTML, CSS, SCSS, JavaScript, JSON, Angular & JSX.
-
-## Bronnen
-
-- What are the best JS linting tools? (z.d.). https://www.slant.co/topics/2411/~best-javascript-linting-tools
