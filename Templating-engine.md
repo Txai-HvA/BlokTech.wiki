@@ -17,6 +17,3 @@ Eerst dacht ik eraan om React te gebruiken, maar dit werd afgeraden en ik wilde 
 Voorbeeld Nunjucks syntax:
 
 ![Nunjucks syntax](https://i.gyazo.com/7fa1120036f3a1eb1a92dfd775d94478.png)
-
-## Bronnen
-- Tate, D. (2018, 13 maart). JavaScript Templating: What is Templating? - Darlene Tate. Medium. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
