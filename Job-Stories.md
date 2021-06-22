@@ -24,7 +24,7 @@ Profiel bewerken had ik gekozen, omdat ik een post/put methode nodig had.
 
 - 1 Wanneer ik een account aanmaak, wil ik mijn favoriete artiesten toevoegen, zodat de matches die ik krijg dezelfde muzieksmaak delen.
 
-Deze job story had ik niet gekozen, omdat registratie werd afgeraden, omdat het te simpel is om te maken.
+Deze job story had ik niet gekozen, omdat registratie werd afgeraden en omdat het maken ervan niet echt een uitdaging is.
 
 - 2 Wanneer ik gekoppeld wordt aan een gebruiker, wil ik dat hij/zij dezelfde muzieksmaak heeft, zodat ik makkelijker gesprekken met hem/haar kan voeren.
 - 3 Wanneer ik tijdens het matchen een gebruiker tegen kom die mijn muzieksmaak deelt, wil ik zijn/haar profiel bewaren, zodat ik later met hem/haar in contact kan komen.
