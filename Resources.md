@@ -5,3 +5,15 @@
 - Watch 'backend lab-4a database acties' | Microsoft Stream. (2021, 14 maart). Stack Overflow. https://web.microsoftstream.com/video/30feae5f-2302-4532-9a2e-0d52673d8767
 - Nunjucks. (z.d.). Nunjucks. https://mozilla.github.io/nunjucks/templating.html
 - CodingSrc. (2018, 21 november). Heroku Tutorial For Beginners - Deploy Your App to Heroku Under 5 Minutes! (Heroku Tutorial). YouTube. https://www.youtube.com/watch?v=aUW5GAFhu6s
+- Instagram - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.instagram.android&hl=nl&gl=US
+- Spotify - Muziek en podcasts - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.spotify.music&hl=nl&gl=US
+- Discord - Praten, chatten en samenkomen - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.discord&hl=nl&gl=US
+- Tinder - Apps op Google Play. (z.d.). Google Play. https://play.google.com/store/apps/details?id=com.tinder&hl=nl&gl=US
+- Git - About Version Control. (z.d.). Git - About Version Control. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+- What are the best JS linting tools? (z.d.). https://www.slant.co/topics/2411/~best-javascript-linting-tools
+- Rules. (z.d.). ESLint - Pluggable JavaScript Linter. Geraadpleegd op 20 juni 2021, van https://eslint.org/docs/user-guide/configuring/rules#configuring-rules
+- ESLint Quickstart - find errors automatically. (2018, 17 april). YouTube. https://www.youtube.com/watch?v=qhuFviJn-es
+- Configuration File · Prettier. (z.d.). Prettier.Io. Geraadpleegd op 22 juni 2021, van https://prettier.io/docs/en/configuration.html
+- Tate, D. (2018, 13 maart). JavaScript Templating: What is Templating? - Darlene Tate. Medium. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+- MongoDB. (z.d.). What is NoSQL? NoSQL Databases Explained. Geraadpleegd op 15 mei 2021, van https://www.mongodb.com/nosql-explained
+
