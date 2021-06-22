@@ -14,4 +14,9 @@ De kleuren van mijn terminal waren die van het thema die ik gebruikte, [Aurora X
 ## Bronnen
 - Microsoft. (2016, 14 april). Theme Color. https://code.visualstudio.com/api/references/theme-color
 
+## Aliases
 
+Ik heb met Git Bash aliases gebruikt. Aliases zijn custom shortcuts voor commandos en zorgen ervoor dat ik sneller nieuwe commits kan pushen.
+Deze zijn verwerkt in de .bashrc file (wzup, 2021).  
+ 
+![Aliases](https://i.gyazo.com/f78b46c70a60f41d1f114ba563773262.png)
