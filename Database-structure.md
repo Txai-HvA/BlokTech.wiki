@@ -2,4 +2,4 @@ Voor het opslaan van data gebruik ik MongoDB. MongoDB is een document database e
 
 ## Structure
 
-![Database structuur](https://i.imgur.com/nqlxmRT.png)
+![Database structuur](https://i.imgur.com/npHNFsO.png)
