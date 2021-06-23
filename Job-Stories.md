@@ -18,7 +18,7 @@ Ik heb gekozen voor deze job story, omdat ik iets anders wilde doen dan liken en
 
 - 6 Wanneer ik een account heb gemaakt, wil ik deze graag kunnen bewerken, zodat het relevant blijft en mensen mij sneller kunnen vinden.
 
-Profiel bewerken had ik gekozen, omdat ik een post/put methode nodig had.
+Profiel bewerken had ik gekozen, omdat ik een post/put methode nodig had. Verder veranderen mensen van muziek smaak of luisteren ze naar nieuwe artiesten en willen ze dit aanpassen op hun profiel. Zo blijven je zoekresultaten relevant.
 
 ## Niet gekozen Job Stories
 
