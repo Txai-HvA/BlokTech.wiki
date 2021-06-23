@@ -19,3 +19,5 @@
 - alias for Git Bash on Windows. wzup (z.d.). Gist. Geraadpleegd op 20 juni 2021, van https://gist.github.com/wzup/36b5159d8c580b827384
 - Microsoft. (2016, 14 april). Theme Color. https://code.visualstudio.com/api/references/theme-color
 - Sumo Logic, Inc. (2021, 1 juni). What is Software Deployment? Sumo Logic. https://www.sumologic.com/glossary/software-deployment/
+- Heroku + node.js error (Web process failed to bind to $PORT within 60 seconds of launch). (2013, 28 maart). Stack Overflow. https://stackoverflow.com/questions/15693192/heroku-node-js-error-web-process-failed-to-bind-to-port-within-60-seconds-of
+- J. (z.d.). Deploying Node.js Apps on Heroku | Heroku Dev Center. Heroku. Geraadpleegd op 20 juni 2021, van https://devcenter.heroku.com/articles/deploying-nodejs#specifying-a-start-script
