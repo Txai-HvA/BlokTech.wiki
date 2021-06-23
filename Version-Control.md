@@ -6,7 +6,7 @@ Aangezien ik nu solo werk aan dit project, maak ik geen gebruik van issues, pull
 
 ## Wanneer en hoe commit ik?
 
-Meestal commit ik wanneer ik een de layout heb aangepast, een fout heb opgelost, wanneer ik code opschoon of comments heb toegevoegd. Meestal commit ik 1 keer per dag, maar ik zou dit regelmatiger moeten doen.
+Meestal commit ik wanneer ik een de layout of een functie heb aangepast, een fout heb opgelost, wanneer ik code opschoon of comments heb toegevoegd. Meestal commit ik 1 keer per dag, maar ik zou dit regelmatiger moeten doen.
 
 Mijn commit messages zijn altijd in het Engels en beschrijven in het kort wat er is verandert.
 
@@ -19,10 +19,21 @@ Voor het commiten maak ik gebruik van Git Bash.
 Voorbeeld:
 
 ```
-$ git add .
 $ git status
+$ git add .
 $ git commit -m "Edited Layout. Added database connection. Started with profile update function and filter function."
 $ git push
 ```
+
+Ik ben later overgestapte op aliases.
+Voorbeeld:
+
+```
+$ status
+$ addall
+$ git commit -m "Edited Layout. Added database connection. Started with profile update function and filter function."
+$ push
+```
+
 
 
