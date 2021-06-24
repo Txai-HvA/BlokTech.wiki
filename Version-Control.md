@@ -35,5 +35,5 @@ $ git commit -m "Edited Layout. Added database connection. Started with profile 
 $ push
 ```
 
-
+![Git bash](https://i.gyazo.com/07f8cfb44678fc2ee8bb41681a0cca1e.png)
 
