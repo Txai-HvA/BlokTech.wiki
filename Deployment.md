@@ -35,4 +35,4 @@ Nadelen
 
 ## Keuze
 
-Uiteindelijk heb ik gekozen voor Heroku, omdat nieuwe commits van Github worden gepushed naar Heroku. Ook heb ik ervoor gekozen omdat er veel documentatie te vinden is en doordat er op Teams fixes te vinden zijn voor errors. Het was wat gedoe om het op te zetten. Ik had wat problemen met mongodb en port, maar uiteindelijk met wat googlen en kijken naar oude berichten in Teams was het gelukt.
+Uiteindelijk heb ik gekozen voor Heroku, omdat nieuwe commits van Github worden gepushed naar Heroku. Ook heb ik ervoor gekozen omdat er veel documentatie te vinden is en doordat er op Teams fixes te vinden zijn voor errors. Het was wat gedoe om het op te zetten. Ik had wat problemen met mongodb en port, maar uiteindelijk met wat googlen en kijken naar oude berichten in Teams was het gelukt om het op te zetten.
