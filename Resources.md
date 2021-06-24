@@ -21,3 +21,4 @@
 - Sumo Logic, Inc. (2021, 1 juni). What is Software Deployment? Sumo Logic. https://www.sumologic.com/glossary/software-deployment/
 - Heroku + node.js error (Web process failed to bind to $PORT within 60 seconds of launch). (2013, 28 maart). Stack Overflow. https://stackoverflow.com/questions/15693192/heroku-node-js-error-web-process-failed-to-bind-to-port-within-60-seconds-of
 - J. (z.d.). Deploying Node.js Apps on Heroku | Heroku Dev Center. Heroku. Geraadpleegd op 20 juni 2021, van https://devcenter.heroku.com/articles/deploying-nodejs#specifying-a-start-script
+- Robards, T. (2021, 25 februari). Setting up a Sass Build Process - ITNEXT. Medium. https://itnext.io/setting-up-a-sass-build-process-aa9fd92fa585
